@@ -1,3 +1,4 @@
+![Simran's purple GitHub profile banner](assets/profile-banner.svg)
 
 <h1 align="center">Hi, I'm Simran 👋</h1>
 
