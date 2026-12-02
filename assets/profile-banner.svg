@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090711"/><stop offset=".55" stop-color="#171027"/><stop offset="1" stop-color="#090711"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#8b5cf6" stop-opacity=".48"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="purple" x2="1"><stop stop-color="#c4a7ff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+</defs>
+<rect width="1600" height="600" fill="url(#bg)"/>
+<ellipse cx="250" cy="540" rx="500" ry="260" fill="url(#glow)"/><ellipse cx="1450" cy="150" rx="420" ry="280" fill="url(#glow)"/>
+<g fill="none" stroke="#8b5cf6" stroke-opacity=".35"><path d="M0 520 Q320 390 560 500 T1100 470 T1600 350" stroke-width="2"/><path d="M1050 60 Q1370 -40 1550 80 Q1590 110 1500 175" stroke-width="2"/></g>
+<g fill="#a78bfa" opacity=".8"><path d="M90 85l8 22 22 8-22 8-8 22-8-22-22-8 22-8z"/><path d="M1460 95l10 27 27 10-27 10-10 27-10-27-27-10 27-10z"/><circle cx="620" cy="130" r="4"/><circle cx="1020" cy="480" r="4"/></g>
+<g stroke="#9b7bea" stroke-opacity=".55" fill="none" stroke-width="2"><path d="M70 0 Q40 120 125 190 T100 400"/><path d="M35 30q75 30 120 100M30 130q70-20 120 10M70 230q70-50 110-30"/></g>
+<g transform="translate(90 335)">
+ <path d="M0 10h360l48 190H42z" fill="#090811" stroke="#9b7bea" stroke-width="5"/>
+ <path d="M42 200h368l-32 18H60z" fill="#30234c" stroke="#8b5cf6" stroke-width="2"/>
+ <circle cx="180" cy="100" r="35" fill="#a78bfa"/><path d="M165 103q-2-20 16-24 17-3 26 10l-7 4 3 11-9 8-9-5-9 8-9-6z" fill="#171027"/>
+ <path d="M75 35h150M75 55h90M75 75h125" stroke="#6d50a8" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+</g>
+<g text-anchor="middle">
+ <text x="820" y="270" font-family="Georgia,serif" font-style="italic" font-size="112" fill="url(#purple)">Simran</text>
+ <path d="M590 300 Q820 340 1050 300" stroke="#8b5cf6" stroke-width="3" fill="none"/>
+ <text x="820" y="365" font-family="monospace" font-size="25" letter-spacing="7" fill="#c4b5fd">LEARN  •  BUILD  •  EXPLORE</text>
+</g>
+<path d="M1170 180v250" stroke="#b69aff" stroke-width="2"/>
+<g font-family="monospace" fill="#c4b5fd" font-size="28" letter-spacing="4">
+ <text x="1220" y="220">PYTHON</text><text x="1220" y="285">DATA ANALYTICS</text><text x="1220" y="350">SQL</text><text x="1220" y="415">AI &amp; TECH</text>
+</g>
+<g transform="translate(1220 485)" fill="#251b3d" stroke="#8b5cf6" stroke-opacity=".7"><rect width="270" height="24" rx="4"/><rect y="30" width="270" height="24" rx="4"/><rect y="60" width="270" height="24" rx="4"/></g>
+<g fill="#9b7bea" opacity=".65"><path d="M40 540q55-65 100 0-55-25-100 0z"/><path d="M95 555q60-70 110-5-60-25-110 5z"/></g>
+</svg>
